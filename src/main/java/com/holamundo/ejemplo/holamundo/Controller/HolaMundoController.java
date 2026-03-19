@@ -17,4 +17,9 @@ public class HolaMundoController {
     public String chaoMundo(){
         return "Chao Mundo";
     }
+
+    @GetMapping("(saludo")
+    public String saludar(){
+        return "Hola Hola";
+    }
 }
